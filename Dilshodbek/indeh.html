@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+      <style>
+         .trending-bar {
+            background-color: #ffffff;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 25px;
+        }
+
+        .trending-list {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .trending-label {
+            font-weight: 800;
+            color: #000080;
+            font-size: 14px;
+        }
+
+        .tag-btn {
+            background-color: #eef2f6;
+            color: #333;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tag-btn:hover, .tag-btn.active {
+            background-color: #000080;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="body1">
+    
+    <header class="header">
+    <a href="" class="header-link">IT LIVE ACADEMY</a>
+</header>
+   
+<button class="top-bton" type="button" aria-label="Yuqoriga chiqish" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+    ^   
+</button>
+
+<div class="container trending-list">
+            <span class="trending-label">Yo'nalishlar:</span>
+            <button class="tag-btn active" onclick="filterCourses('all', this)">#Python</button>
+            <button class="tag-btn" onclick="filterCourses('python', this)"># Barchasi</button>
+            <button class="tag-btn" onclick="filterCourses('cpp', this)">#C++ </button>
+            <button class="tag-btn" onclick="filterCourses('js', this)"># JavaScript</button>
+            <button class="tag-btn" onclick="filterCourses('pentesting', this)"># IT LIVE</button>
+        </div>
+    </div>
+
+<div class="content">
+    <h1>Bizning sayitimiz</h1>
+    <a class="link" href="/Dilshodbek/index.html">IT LAVE</a>
+
+    <a class="link" href="/Dilshodbek/c++.html">C++</a>
+
+    <a class="link" href="/Dilshodbek/js.html">JavaScript</a>
+
+    <a class="link" href="/Dilshodbek/bosh sahifa.html">bosh sahifa</a>
+    
+   <img src="/Dilshodbek/img/python.jpg" alt="IT LIVE">
+   
+   <p> — 1991-yilda Gvido van Rossum (Guido van Rossum) tomonidan yaratilgan yuqori darajadagi, umumiy maqsadli dasturlash tili.
+     U o‘qilishi oson va tushunarli sintaksisi
+     tufayli ham yangi boshlovchilar, ham tajribali dasturchilar orasida eng
+     ommabop tillardan biriga aylangan.</p>
+     <p>Kod bloklari figurali qavslar o‘rniga bo‘shliq (chekinish / indentation) orqali ajratiladi,
+         bu esa kodni tartibli va o‘qishga qulay qiladi</p>
+         <p> O‘zgaruvchining turini oldindan ko‘rsatish shart emas — u qiymatga qarab avtomatik aniqlanadi.</p>
+         <p>Windows, macOS va Linux tizimlarida deyarli o‘zgarishsiz ishlaydi.</p>
+         <p> Minglab tayyor kutubxona va freymvorklar mavjud.</p>
+         <p> Ma’lumotlarni tahlil qilish, neyron tarmoqlar va AI modellari.</p>
+         <p>Django va Flask kabi freymvorklar yordamida saytlar va backend tizimlar yaratish.</p>
+         <p> Kundalik vazifalarni avtomatlashtirish, fayllar va ma’lumotlar bilan ishlash.</p>
+         <p> NumPy, Pandas va Matplotlib kabi vositalar orqali hisob-kitob va vizualizatsiya.</p>
+         <p>Python’da eng ko‘p ishlatiladigan turlar:
+• int — butun sonlar (masalan, 26)
+• float — haqiqiy/kasr sonlar (masalan, 3.14)
+• str — matnlar (masalan, "Salom")
+• bool — mantiqiy qiymatlar (True yoki False)
+• list, tuple, dict, set — ro‘yxat, o‘zgarmas ro‘yxat, lug‘at va to‘plamlar</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT LIVE ACADEMY — Zamonaviy IT kurslari</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            text-decoration: none;
+            color: #1a1a1a;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span.red {
+            color: #e60000;
+        }
+
+        .logo span.dot {
+            width: 8px;
+            height: 8px;
+            background-color: #e60000;
+            display: inline-block;
+            margin-left: 3px;
+            margin-bottom: 12px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #000080;
+        }
+
+        .btn-register {
+            background-color: #000080;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-register:hover {
+            background-color: #0000b3;
+        }
+
+        .trending-bar {
+            background-color: #ffffff;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 25px;
+        }
+
+        .trending-list {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .trending-label {
+            font-weight: 800;
+            color: #000080;
+            font-size: 14px;
+        }
+
+        .tag-btn {
+            background-color: #eef2f6;
+            color: #333;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tag-btn:hover, .tag-btn.active {
+            background-color: #000080;
+            color: #ffffff;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 2fr;
+            gap: 25px;
+            margin-bottom: 40px;
+            flex: 1;
+        }
+
+        .hero-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            margin-bottom: 25px;
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, #000080 0%, #001f3f 100%);
+            color: #ffffff;
+            padding: 40px 30px;
+        }
+
+        .hero-banner .badge {
+            background-color: #e60000;
+            color: white;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: 700;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-banner h1 {
+            font-size: 32px;
+            margin: 15px 0;
+            line-height: 1.2;
+        }
+
+        .hero-banner p {
+            font-size: 16px;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .course-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 4px solid #000080;
+            transition: transform 0.2s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .course-category {
+            font-size: 12px;
+            color: #e60000;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .course-card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        .course-card p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        .sidebar {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            height: fit-content;
+        }
+
+        .sidebar-title {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sidebar-title::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            background-color: #000080;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .news-item {
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .news-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .news-meta {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 5px;
+        }
+
+        .news-item h4 {
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 1.4;
+            color: #1a1a1a;
+            cursor: pointer;
+        }
+
+        .news-item h4:hover {
+            color: #000080;
+        }
+
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            padding: 30px 0;
+            font-size: 14px;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+            .courses-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        .top-bton {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+
+    padding: 15px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <span class="red">iT</span>live<span class="dot"></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="indeh.html">Python</a></li>
+                <li><a href="index.html">IT Live</a></li>
+                <li><a href="js.html">Java Script</a></li>
+                <li><a href="c++.html">C++</a></li>
+            </ul>
+            <button class="btn-register" onclick="alert('Kursga yozilish oynasi tez orada ochiladi!')">Kursga yozilish</button>
+        </div>
+    </header>
+
+    <div class="trending-bar">
+        <div class="container trending-list">
+            <span class="trending-label">Yo'nalishlar:</span>
+            <button class="tag-btn active" onclick="filterCourses('all', this)"># Barchasi</button>
+            <button class="tag-btn" onclick="filterCourses('python', this)"># Python</button>
+            <button class="tag-btn" onclick="filterCourses('cpp', this)"># C++</button>
+            <button class="tag-btn" onclick="filterCourses('js', this)"># JavaScript</button>
+            <button class="tag-btn" onclick="filterCourses('pentesting', this)"># IT LIVE</button>
+        </div>
+    </div>
+
+    <div class="container main-grid">
+        <div>
+            <div class="hero-card">
+                <div class="hero-banner">
+                    <span class="badge">IT LIVE ACADEMY</span>
+                    <h1>Kelajak kasblarini biz bilan o'rganing</h1>
+                    <p>Frontend, Backend, dasturlash asoslari hamda kiberxavfsizlik (pentesting) kabi zamonaviy IT kurslari.</p>
+                </div>
+            </div>
+
+            <div class="courses-grid" id="coursesContainer">
+                <div class="course-card" data-tag="python">
+                    <div class="course-category">Backend</div>
+                    <h3>Python Dasturlash</h3>
+                    <p>Noldan boshlab mukammal veb-serverlar, ma'lumotlar bazasi va Telegram botlar yaratishni o'rganing.</p>
+                </div>
+
+                <div class="course-card" data-tag="js">
+                    <div class="course-category">Frontend & Backend</div>
+                    <h3>JavaScript (React / Node.js)</h3>
+                    <p>Zamonaviy va interaktiv veb-saytlar hamda tezkor veb-ilovalarni ishlab chiqish texnologiyalari.</p>
+                </div>
+
+                <div class="course-card" data-tag="cpp">
+                    <div class="course-category">Dasturlash asoslari</div>
+                    <h3>C++ va Algoritmlar</h3>
+                </div>
+
+                <div class="course-card" data-tag="AI">
+                    <div class="course-category">Dasturlash asoslari</div>
+                    <h3>AI ni biz bilan birga o'rganing</h3>
+                    <p>AI va zamonaviy kasblarni biz bilan birga o'rganing IT Live academyda</p>
+                </div>
+<button class="top-bton" type="button" aria-label="Yuqoriga chiqish" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+    ^   
+</button>
+</body>
+</html>

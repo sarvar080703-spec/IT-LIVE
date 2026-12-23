@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+        <style>
+         .trending-bar {
+            background-color: #ffffff;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 25px;
+        }
+
+        .trending-list {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .trending-label {
+            font-weight: 800;
+            color: #000080;
+            font-size: 14px;
+        }
+
+        .tag-btn {
+            background-color: #eef2f6;
+            color: #333;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tag-btn:hover, .tag-btn.active {
+            background-color: #000080;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+    <a href="" class="header-link">IT LIVE ACADEMY</a>
+</header>
+
+<button class="top-bton" type="button" aria-label="Yuqoriga chiqish" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+    ^   
+</button>
+
+<div class="container trending-list">
+            <span class="trending-label">Yo'nalishlar:</span>
+            <button class="tag-btn active" onclick="filterCourses('all', this)">#JavaScript </button>
+            <button class="tag-btn" onclick="filterCourses('python', this)"># Barchasi</button>
+            <button class="tag-btn" onclick="filterCourses('cpp', this)">#IT LIVE </button>
+            <button class="tag-btn" onclick="filterCourses('js', this)">#Python </button>
+            <button class="tag-btn" onclick="filterCourses('pentesting', this)">#C++ </button>
+        </div>
+    </div>
+
+<div class="content">
+    <a class="link" href="/Dilshodbek/index.html">IT LAVE</a>
+
+    <a class="link" href="/Dilshodbek/c++.html">C++</a>
+
+    <a class="link" href="/Dilshodbek/bosh sahifa.html">bosh sahifa</a>
+
+    <a class="link" href="/Dilshodbek/indeh.html">Python</a>
+
+     <img src="/Dilshodbek/img/javaskript.jpg" alt="IT LIVE">
+
+     <p>bu veb-sahifalarga interaktivlik va jonlilik bag‘ishlovchi, shuningdek serverlar, mobil ilovalar va botlar yaratishda keng
+         qo‘llaniladigan mashhur dasturlash tili.</p>
+         <p>HTML (sahifa tuzilishi) va CSS (dizayn) bilan birgalikda ishlaydi va tugmalar bosilganda, formalar to‘ldirilganda yoki
+             ma'lumotlar yangilanganda sahifani harakatga keltiradi.</p>
+            <p> Uni ishga tushirish uchun maxsus dastur o‘rnatish shart emas, barcha zamonaviy brauzerlar JavaScript kodini tushunadi.</p>
+            <p> Dastlab faqat brauzer uchun yaratilgan bo‘lsa-da, bugungi kunda Node.js texnologiyasi orqali server (backend) qismini,
+                 Telegram botlarni va hatto kompyuter hamda mobil ilovalarni yozishda ham ishlatiladi.</p>
+                 <p> Sintaksisi sodda va tushunarli bo‘lib, dasturlashni endi boshlayotganlar uchun yaxshi tanlov hisoblanadi.</p>
+                 
+</div>
+</body>
+</html>

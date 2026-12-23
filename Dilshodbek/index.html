@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+        <style>
+         .trending-bar {
+            background-color: #ffffff;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 25px;
+        }
+
+        .trending-list {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .trending-label {
+            font-weight: 800;
+            color: #000080;
+            font-size: 14px;
+        }
+
+        .tag-btn {
+            background-color: #eef2f6;
+            color: #333;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tag-btn:hover, .tag-btn.active {
+            background-color: #000080;
+            color: #ffffff;
+        }
+    </style>
+  
+</head>
+<body>
+    <!-- <div class="box">box 1</div>
+<div class="box">box 2</div>
+<div class="box">box 3</div>
+
+
+<div class="box">box 1</div>
+<div class="box move">box 2</div>
+<div class="box">box 3</div>
+
+
+<div class="parent">
+    <div class="child">
+        BADGE           
+    </div>    
+</div> -->
+
+
+
+<button class="top-bton" type="button" aria-label="Yuqoriga chiqish" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+    ^   
+</button>
+
+<header class="header">
+    <a href="" class="header-link">IT LIVE ACADEMY</a>
+</header>
+
+<div class="container trending-list">
+            <span class="trending-label">Yo'nalishlar:</span>
+            <button class="tag-btn active" onclick="filterCourses('all', this)"># IT LIVE</button>
+            <button class="tag-btn" onclick="filterCourses('python', this)"># Barchasi</button>
+            <button class="tag-btn" onclick="filterCourses('cpp', this)">#Python </button>
+            <button class="tag-btn" onclick="filterCourses('js', this)"># C++</button>
+            <button class="tag-btn" onclick="filterCourses('pentesting', this)">#JavaScript </button>
+        </div>
+    </div>
+
+<div class="content">
+    <h1>Bizning sayitimiz</h1>
+    <a class="link" href="/Dilshodbek/indeh.html">Python</a>
+    <a class="link" href="/Dilshodbek/bosh sahifa.html">bosh sahifa</a>
+    <a class="link" href="/Dilshodbek/c++.html">C++</a>
+    <a class="link" href="/Dilshodbek/js.html">JavaScript</a>
+    <p> Frontend, Backend, dasturlash asoslari hamda kiberxavfsizlik (pentesting)kabi zamonaviy IT kurslari.</p>
+   <img src="/Dilshodbek/img/ITLIVE.jpg" alt="IT LIVE">
+   <p> Haftada 3 kun darslar (jumladan oʻqituvchi va assistent ishtirokida amaliy mashgʻulotlar), shuningdek onlayn oʻqish va video darslar imkoniyati mavjud.</p>
+   <p> Sirdaryo viloyati, Guliston shahri, Taraqqiyot MFY, Sayxun koʻchasi, 3</p>
+</div>
+</body>
+</html>

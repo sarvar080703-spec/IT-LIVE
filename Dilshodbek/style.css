@@ -1,0 +1,92 @@
+.body1{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+.box{
+    width:200px;
+    padding-inline: 10px;
+    margin: 10px;
+    background-color: lightblue;
+    position: static;
+}
+
+
+.box{
+    width:200px;
+    padding-inline: 10px;
+    margin: 10px;
+    background-color: lightblue;
+}
+.move {
+    position:relative;
+    top: 20px;
+    left: 30px;
+    background-color: orange;
+}
+
+
+.parent {
+    width: 400px;
+    height: 250;
+    background-color: lightblue;
+    position: relative;
+}
+
+child{
+    width: 100px;
+    padding: 14px;
+    background-color: orange;
+
+    position: absolute;
+    top: 15px;
+    right: 100px;
+}
+
+
+.top-bton {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+
+    padding: 15px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+.header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-link {
+    color: rgb(250, 246, 246);
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: navy;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.content {
+    height: 1200px;
+}
